@@ -378,88 +378,6 @@ body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);min
 .modal-btns{display:flex;gap:8px;justify-content:flex-end}
 .modal-cancel{background:none;border:0.5px solid var(--border-md);border-radius:9px;padding:8px 16px;font-size:13px;cursor:pointer;color:var(--muted);font-family:'DM Sans',sans-serif}
 .modal-save{background:var(--green);border:none;color:#fff;border-radius:9px;padding:8px 16px;font-size:13px;cursor:pointer;font-family:'DM Sans',sans-serif;font-weight:500}
-
-/* ════════════════════════════
-   WRITING PLAN (read-only)
-════════════════════════════ */
-.writing-plan{background:var(--surface);border:0.5px solid var(--border);border-radius:var(--r-lg);padding:1.25rem;margin-bottom:16px}
-.wp-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
-.wp-title-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.wp-title{font-size:15px;font-weight:600;letter-spacing:-0.01em;line-height:1.35}
-.wp-badge{font-size:11px;padding:2px 8px;border-radius:20px;font-weight:500;background:var(--surface2);color:var(--muted)}
-.wp-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:4px;font-size:11px;color:var(--muted)}
-.wp-updated{font-family:'DM Mono',monospace}
-.wp-link{color:var(--green);text-decoration:none;font-weight:500}
-.wp-link:hover{text-decoration:underline}
-.wp-count{font-size:13px;font-weight:600;font-family:'DM Mono',monospace;color:var(--green);flex-shrink:0;padding-top:2px}
-.wp-track{height:6px;background:var(--surface2);border-radius:3px;overflow:hidden;margin-top:12px}
-.wp-track-sm{height:4px;margin-top:8px}
-.wp-fill{height:100%;border-radius:3px;background:var(--green)}
-.wp-phases{display:flex;flex-direction:column;gap:10px;margin-top:14px}
-.wp-phase{background:var(--bg);border:0.5px solid var(--border);border-radius:var(--r);padding:10px 12px}
-.wp-phase-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
-.wp-phase-main{min-width:0}
-.wp-phase-name{font-size:13px;font-weight:600;line-height:1.4}
-.wp-phase-window{font-size:11px;color:var(--muted);margin-top:2px;font-family:'DM Mono',monospace}
-.wp-phase-count{font-size:11px;font-family:'DM Mono',monospace;color:var(--muted);flex-shrink:0;padding-top:2px}
-.wp-items{list-style:none;display:flex;flex-direction:column;gap:2px;margin-top:8px}
-.wp-item{display:flex;align-items:flex-start;gap:8px;padding:5px 2px;cursor:default}
-.wp-chk{width:16px;height:16px;border:1.5px solid var(--border-md);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px;background:transparent;padding:0;color:inherit;cursor:pointer;font:inherit}
-button.wp-chk:disabled{opacity:0.55;cursor:progress}
-.wp-item.done .wp-chk{background:var(--green);border-color:var(--green)}
-.wp-chk i{font-size:9px;color:#fff;display:none}
-.wp-item.done .wp-chk i{display:block}
-.wp-text{flex:1;font-size:12px;line-height:1.45;color:var(--text);min-width:0}
-.wp-item.done .wp-text{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--faint)}
-.wp-missing{font-size:12px;color:var(--muted);line-height:1.5}
-.wp-daily-block{margin-bottom:14px;padding-bottom:14px;border-bottom:0.5px solid var(--border)}
-.wp-daily{background:var(--green-pale);border-left:3px solid var(--green);border-radius:var(--r);padding:12px 14px}
-.wp-daily-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
-.wp-daily-label{font-size:14px;font-weight:600}
-.wp-daily-meta{display:flex;align-items:center;gap:8px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
-.wp-daily-date{font-size:11px;color:var(--muted);font-family:'DM Mono',monospace}
-.wp-daily-mins{font-size:11px;font-weight:600;background:var(--surface);color:var(--text);border-radius:20px;padding:2px 8px}
-.wp-daily-empty{font-size:12px;color:var(--muted);margin-bottom:4px}
-.wp-daily-when{font-size:12px;font-weight:600;margin-bottom:6px}
-.wp-daily-note{margin-top:8px;font-size:11px;color:var(--muted);line-height:1.45}
-.wp-roll{margin-top:8px;font-size:11px;color:var(--muted);line-height:1.45}
-.wp-daily .wp-item{flex-wrap:wrap}
-.wp-tick{margin-left:auto;font-size:11px;font-weight:500;color:var(--green);text-decoration:none;white-space:nowrap;flex-shrink:0}
-.wp-tick:hover{text-decoration:underline}
-.wp-sync{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px;font-size:11px;color:var(--muted);line-height:1.45}
-.wp-token{background:none;border:0;padding:0;color:var(--green);font:inherit;font-weight:500;cursor:pointer}
-.wp-token:hover{text-decoration:underline}
-.wp-status.is-error{color:var(--red)}
-.wp-daily .wp-items{margin-top:0}
-.wp-daily .wp-chk{width:18px;height:18px;margin-top:1px}
-.wp-daily .wp-text{font-size:14px;font-weight:500}
-a.wp-task-link{color:inherit;font-weight:inherit;text-decoration:none}
-a.wp-task-link:hover{text-decoration:underline}
-.wp-task-ext{margin-left:0.2em;font-size:0.8em;color:var(--muted)}
-.wp-item-date{font-size:11px;font-family:'DM Mono',monospace;color:var(--muted);flex-shrink:0;padding-top:1px}
-.wp-overdue{margin-top:10px}
-.wp-overdue-label{font-size:11px;font-weight:600;color:var(--muted);margin-bottom:2px}
-.wp-overdue .wp-items{margin-top:0}
-.wp-overdue .wp-item{padding:3px 0}
-.wp-overdue .wp-text{font-size:12px;font-weight:400;color:var(--muted)}
-.wp-overdue .wp-chk{width:14px;height:14px;border-color:var(--faint)}
-.wp-week{margin-top:10px;border:0.5px solid var(--border);border-radius:var(--r);background:var(--surface);overflow:hidden}
-.wp-week summary{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 12px;cursor:pointer;font-size:12px;font-weight:600;list-style:none}
-.wp-week summary::-webkit-details-marker{display:none}
-.wp-week summary::marker{content:''}
-.wp-week-sum{display:flex;align-items:center;gap:6px}
-.wp-week summary .ti{font-size:14px;color:var(--muted);transition:transform 0.15s;transform:rotate(-90deg)}
-.wp-week[open] summary .ti{transform:rotate(0deg)}
-.wp-week-count{font-family:'DM Mono',monospace;font-size:11px;font-weight:500;color:var(--muted)}
-.wp-week-items{margin-top:0;padding:0 10px 8px}
-.wp-week .wp-item.is-today{background:var(--green-pale);border-radius:8px;padding:6px}
-@media(max-width:600px){
-  .writing-plan{padding:1rem}
-  .wp-title{font-size:14px}
-  .wp-head{gap:8px}
-  .wp-daily{padding:10px 12px}
-  .wp-daily .wp-text{font-size:14px}
-}
 </style>
 </head>
 <body>
@@ -485,9 +403,6 @@ a.wp-task-link:hover{text-decoration:underline}
 
     <!-- Sprint block -->
     <div class="sprint-card" id="sprintCard"></div>
-
-    <!-- Photo Story writing plan: static JSON, display only -->
-    <div class="writing-plan" id="writingPlanCard" hidden></div>
 
     <div class="goals-header">
       <div class="goals-title">年度目标</div>
@@ -668,6 +583,7 @@ a.wp-task-link:hover{text-decoration:underline}
           </div>
           <div id="vocabForm" class="add-form" style="margin-bottom:10px">
             <input type="text" id="newVocabWord" placeholder="单词…" maxlength="40" style="flex:1;min-width:100px"/>
+            <button type="button" id="translateVocabBtn" class="btn-no" style="white-space:nowrap">✨ 翻译</button>
             <input type="text" id="newVocabMeaning" placeholder="中文释义…" maxlength="80" style="flex:1.5;min-width:120px"/>
             <input type="text" id="newVocabExample" placeholder="例句（可选）…" maxlength="200" style="flex:2;min-width:160px"/>
             <select id="newVocabLang"><option value="en">EN</option><option value="nl">NL</option></select>
@@ -811,7 +727,7 @@ a.wp-task-link:hover{text-decoration:underline}
     }
   });
 </script>
-<script src="writing-plan-github.js"></script>
+
 <script>
 const KEY='daily-tracker-v3';
 const HABITS=[
@@ -1417,6 +1333,7 @@ function addVocab(){
   document.getElementById('newVocabWord').value='';
   document.getElementById('newVocabMeaning').value='';
   document.getElementById('newVocabExample').value='';
+  _trLast='';
   vocabFormOpen=false;
   document.getElementById('vocabForm').classList.remove('open');
   save();renderVocab();renderHighlights();
@@ -1438,6 +1355,7 @@ document.getElementById('cancelVocab').addEventListener('click',()=>{
   document.getElementById('newVocabWord').value='';
   document.getElementById('newVocabMeaning').value='';
   document.getElementById('newVocabExample').value='';
+  _trLast='';
 });
 document.getElementById('confirmVocab').addEventListener('click',addVocab);
 document.getElementById('newVocabMeaning').addEventListener('keydown',e=>{if(e.key==='Enter')addVocab();});
@@ -1568,6 +1486,43 @@ document.getElementById('cancelBulkNote').addEventListener('click',()=>{
   document.getElementById('bulkNoteText').value='';
 });
 document.getElementById('confirmBulkNote').addEventListener('click',bulkAddNotes);
+
+/* ══ AUTO TRANSLATE ══ */
+let _trLast='';
+async function translateVocab(auto){
+  const wEl=document.getElementById('newVocabWord');
+  const mEl=document.getElementById('newVocabMeaning');
+  const btn=document.getElementById('translateVocabBtn');
+  const word=wEl.value.trim();
+  if(!word) return;
+  if(auto && (mEl.value.trim() || word===_trLast)) return;
+  _trLast=word;
+  const old=btn.textContent;
+  btn.textContent='翻译中…'; btn.disabled=true;
+  try{
+    const res=await fetch(OCR_WORKER_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({mode:'translate',word,lang:document.getElementById('newVocabLang').value})});
+    const raw=await res.text();
+    let r; try{ r=JSON.parse(raw); }catch(e){ throw new Error('返回内容不是JSON'); }
+    if(r.error) throw new Error(r.error);
+    if(r.debug) throw new Error('API状态'+r.status);
+    if(!r.meaning) throw new Error('没有结果');
+    if(wEl.value.trim()!==word) return; // user kept typing
+    if(r.word && r.word.toLowerCase()!==word.toLowerCase()) wEl.value=r.word;
+    mEl.value=(r.meaning+(r.note?`（${r.note}）`:'')).slice(0,80);
+    if(r.lang==='en'||r.lang==='nl') document.getElementById('newVocabLang').value=r.lang;
+    mEl.style.outline=r.confident===false?'1.5px solid #E24B4A':'';
+    mEl.title=r.confident===false?'AI 不太确定，请核对':'';
+    mEl.focus(); mEl.select();
+  }catch(e){
+    mEl.placeholder='翻译失败：'+(e.message||'')+'，请手动输入';
+  }finally{
+    btn.textContent=old; btn.disabled=false;
+  }
+}
+document.getElementById('translateVocabBtn').addEventListener('click',()=>translateVocab(false));
+document.getElementById('newVocabWord').addEventListener('keydown',e=>{ if(e.key==='Enter'){ e.preventDefault(); translateVocab(false); } });
+document.getElementById('newVocabWord').addEventListener('blur',()=>translateVocab(true));
+document.getElementById('newVocabMeaning').addEventListener('input',e=>{ e.target.style.outline=''; });
 
 /* ══ VOCAB QUIZ ══ */
 var MASTER_STREAK=3, MASTER_ACC=0.8;
@@ -2526,322 +2481,7 @@ document.getElementById('goalModalSave').addEventListener('click',()=>{
   save();renderGoals();
 });
 
-/* ══ WRITING PLAN (data/writing-plan.json, done flags sync to GitHub) ══ */
-function escAttr(s){return esc(s).replace(/"/g,'&quot;')}
-const WP_TOKEN_KEY='writing-plan-github-token';
-let _writingPlan=null;
-let _writingPlanStatus='';
-let _writingPlanStatusError=false;
-let _wpSaving=false;
-
-function readWritingPlanToken(){
-  try{return localStorage.getItem(WP_TOKEN_KEY)||'';}catch(e){return '';}
-}
-function writeWritingPlanToken(value){
-  try{
-    if(value) localStorage.setItem(WP_TOKEN_KEY, value);
-    else localStorage.removeItem(WP_TOKEN_KEY);
-  }catch(e){}
-}
-function ensureWritingPlanToken(){
-  const existing=readWritingPlanToken();
-  if(existing) return existing;
-  const entered=window.prompt('请输入 GitHub fine-grained token。它只保存在这台浏览器里，不会写入仓库。');
-  if(entered===null) return '';
-  const token=entered.trim();
-  if(!token) return '';
-  writeWritingPlanToken(token);
-  return token;
-}
-function setWritingPlanStatus(text, isError){
-  _writingPlanStatus=text||'';
-  _writingPlanStatusError=!!isError;
-}
-function openWritingPlanTokenSettings(){
-  const entered=window.prompt('输入新的 GitHub token。留空则清除。它只保存在这台浏览器里。', '');
-  if(entered===null) return;
-  writeWritingPlanToken(entered.trim());
-  setWritingPlanStatus(entered.trim()?'已更新令牌。':'已清除令牌。', false);
-  if(_writingPlan) renderWritingPlan(_writingPlan);
-}
-async function toggleWritingPlanTask(target, done){
-  if(_wpSaving||!_writingPlan) return;
-  const token=ensureWritingPlanToken();
-  if(!token){
-    setWritingPlanStatus('未保存：需要 GitHub 令牌。', true);
-    renderWritingPlan(_writingPlan);
-    return;
-  }
-  if(!window.WritingPlanGitHub){
-    setWritingPlanStatus('保存功能没有加载。', true);
-    renderWritingPlan(_writingPlan);
-    return;
-  }
-  _wpSaving=true;
-  setWritingPlanStatus('正在保存…', false);
-  const statusEl=document.getElementById('writingPlanStatus');
-  if(statusEl){statusEl.textContent='正在保存…';statusEl.classList.remove('is-error');}
-  try{
-    const result=await WritingPlanGitHub.saveWritingPlanDone({token, target, done});
-    _writingPlan=result.plan;
-    setWritingPlanStatus('已保存到 GitHub。页面已更新；GitHub Pages 可能要 1–2 分钟才和仓库一致。', false);
-    renderWritingPlan(_writingPlan);
-  }catch(e){
-    setWritingPlanStatus(e&&e.message?e.message:'保存失败。', true);
-    renderWritingPlan(_writingPlan);
-  }finally{
-    _wpSaving=false;
-  }
-}
-
-async function loadWritingPlan(){
-  const card=document.getElementById('writingPlanCard');
-  if(!card) return;
-  try{
-    const r=await fetch('data/writing-plan.json');
-    if(!r.ok) throw new Error('not found');
-    const plan=await r.json();
-    if(!plan||typeof plan!=='object'||!Array.isArray(plan.phases)) throw new Error('bad shape');
-    _writingPlan=plan;
-    renderWritingPlan(plan);
-  }catch(e){
-    card.hidden=false;
-    card.innerHTML='<div class="wp-missing">写作计划暂时无法加载</div>';
-  }
-}
-
-function planDayLabel(s){
-  const d=parseD(s);
-  return (d.getMonth()+1)+'月'+d.getDate()+'日 周'+WEEKDAYS[d.getDay()];
-}
-function planDayShort(s){
-  const d=parseD(s);
-  return (d.getMonth()+1)+'月'+d.getDate()+'日';
-}
-function planToday(){
-  try{
-    const parts=new Intl.DateTimeFormat('en-US',{timeZone:'Europe/Amsterdam',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
-    const get=t=>parts.find(p=>p.type===t).value;
-    const s=get('year')+'-'+get('month')+'-'+get('day');
-    if(/^\d{4}-\d{2}-\d{2}$/.test(s)) return s;
-  }catch(e){}
-  return todayStr();
-}
-function planDaysBetween(a,b){
-  const [ay,am,ad]=a.split('-').map(Number);
-  const [by,bm,bd]=b.split('-').map(Number);
-  return Math.round((Date.UTC(by,bm-1,bd)-Date.UTC(ay,am-1,ad))/864e5);
-}
-function rollWritingPlanTasks(tasks, today){
-  const undone=tasks.filter(t=>!t.done);
-  let shift=0;
-  if(undone.length&&undone[0].date<today) shift=planDaysBetween(undone[0].date, today);
-  const rolled=tasks.map(t=>({date:t.done?t.date:addDays(t.date,shift), sourceDate:t.date, text:t.text, done:t.done, link:t.link}));
-  let end='';
-  rolled.forEach(t=>{if(t.date>end) end=t.date;});
-  return {tasks:rolled, shift, end};
-}
-const WP_GITHUB_EDIT='https://github.com/Kangstantine/my-daily-tracker/edit/main/data/writing-plan.json';
-function planWeekRange(day){
-  const t=parseD(day);
-  const dow=t.getDay()===0?6:t.getDay()-1;
-  t.setDate(t.getDate()-dow);
-  const start=t.getFullYear()+'-'+pad(t.getMonth()+1)+'-'+pad(t.getDate());
-  return {start, end:addDays(start,6)};
-}
-function writingPlanDaily(plan){
-  const daily=plan&&plan.daily;
-  if(!daily||typeof daily!=='object'||Array.isArray(daily)) return null;
-  const tasks=[];
-  const raw=Array.isArray(daily.tasks)?daily.tasks:[];
-  raw.forEach(it=>{
-    if(!it||typeof it!=='object') return;
-    if(typeof it.date!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(it.date)) return;
-    tasks.push({date:it.date, text:typeof it.text==='string'?it.text:'', done:!!it.done, link:typeof it.link==='string'?it.link.trim():''});
-  });
-  tasks.sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0);
-  const mins=Number(daily.minutesPerDay);
-  return {
-    minutes:Number.isFinite(mins)&&mins>0?mins:0,
-    note:typeof daily.note==='string'?daily.note.trim():'',
-    tasks
-  };
-}
-function planTaskHref(task){
-  const link=task&&typeof task.link==='string'?task.link.trim():'';
-  return /^https?:\/\//i.test(link)?link:'';
-}
-function appendPlanTask(ul, task, opts){
-  const li=document.createElement('li');
-  li.className='wp-item'+(task.done?' done':'')+(opts&&opts.today?' is-today':'');
-  const date=opts&&opts.showDate?`<span class="wp-item-date">${esc(planDayShort(task.date))}</span>`:'';
-  const href=planTaskHref(task);
-  const label=esc(task.text);
-  const body=href?`<a class="wp-task-link" href="${escAttr(href)}" target="_blank" rel="noopener noreferrer">${label}<span class="wp-task-ext" aria-hidden="true">↗</span></a>`:label;
-  const tick=opts&&opts.tickUrl?`<a class="wp-tick" href="${escAttr(opts.tickUrl)}" target="_blank" rel="noopener noreferrer">去 GitHub 打钩</a>`:'';
-  li.innerHTML=`<button type="button" class="wp-chk" role="checkbox" aria-checked="${task.done?'true':'false'}" aria-label="${escAttr(task.text)}"><i class="ti ti-check"></i></button>${date}<span class="wp-text">${body}</span>${tick}`;
-  const btn=li.querySelector('.wp-chk');
-  if(opts&&opts.target){
-    btn.addEventListener('click',()=>{
-      if(_wpSaving) return;
-      btn.disabled=true;
-      li.classList.toggle('done', !task.done);
-      btn.setAttribute('aria-checked', task.done?'false':'true');
-      toggleWritingPlanTask(opts.target, !task.done);
-    });
-  }
-  ul.appendChild(li);
-}
-function buildWritingPlanDaily(plan, day){
-  const daily=writingPlanDaily(plan);
-  if(!daily) return null;
-  const rolled=rollWritingPlanTasks(daily.tasks, day);
-  const tasks=[...rolled.tasks].sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0);
-  const shift=rolled.shift;
-  const block=document.createElement('div');
-  block.className='wp-daily-block';
-  const onDay=tasks.filter(t=>t.date===day);
-  const undoneOnDay=onDay.filter(t=>!t.done);
-  let focus=undoneOnDay.length?undoneOnDay:onDay, when='', empty='';
-  if(!focus.length){
-    const next=tasks.find(t=>t.date>day&&!t.done)||tasks.find(t=>t.date>day);
-    if(next){
-      focus=tasks.filter(t=>t.date===next.date&&t.done===next.done);
-      when='下一项 · '+planDayLabel(next.date);
-      empty='今天没有安排';
-    }else if(tasks.length){
-      empty='没有更晚的每日任务';
-    }else{
-      empty='还没有每日任务';
-    }
-  }
-  const sec=document.createElement('section');
-  sec.className='wp-daily';
-  sec.setAttribute('aria-label','今日任务');
-  const meta=[`<span class="wp-daily-date">${esc(planDayLabel(day))}</span>`];
-  if(daily.minutes) meta.push(`<span class="wp-daily-mins">${daily.minutes} 分钟</span>`);
-  sec.innerHTML=`
-    <div class="wp-daily-head">
-      <div class="wp-daily-label">今日任务</div>
-      <div class="wp-daily-meta">${meta.join('')}</div>
-    </div>
-    ${empty?`<div class="wp-daily-empty">${esc(empty)}</div>`:''}
-    ${when?`<div class="wp-daily-when">${esc(when)}</div>`:''}
-    ${focus.length?'<ul class="wp-items wp-daily-items"></ul>':''}
-    ${shift?`<div class="wp-roll">已顺延 ${shift} 天，第一步至 ${esc(rolled.end)}</div>`:''}
-    ${daily.note?`<div class="wp-daily-note">${esc(daily.note)}</div>`:''}`;
-  const focusList=sec.querySelector('.wp-daily-items');
-  if(focusList) focus.forEach((t,i)=>appendPlanTask(focusList, t, {
-    tickUrl:i===0?WP_GITHUB_EDIT:'',
-    target:{type:'daily', date:t.sourceDate||t.date, text:t.text}
-  }));
-  block.appendChild(sec);
-
-  const range=planWeekRange(day);
-  const week=tasks.filter(t=>t.date>=range.start&&t.date<=range.end);
-  if(week.length){
-    const done=week.filter(t=>t.done).length;
-    const det=document.createElement('details');
-    det.className='wp-week';
-    det.open=true;
-    det.innerHTML=`
-      <summary>
-        <span class="wp-week-sum"><i class="ti ti-chevron-down"></i> 本周每日</span>
-        <span class="wp-week-count">${done}/${week.length}</span>
-      </summary>
-      <ul class="wp-items wp-week-items"></ul>`;
-    const list=det.querySelector('ul');
-    week.forEach(t=>appendPlanTask(list, t, {
-      showDate:true,
-      today:t.date===day,
-      target:{type:'daily', date:t.sourceDate||t.date, text:t.text}
-    }));
-    block.appendChild(det);
-  }
-  return {block, shift};
-}
-
-function renderWritingPlan(plan, asOf){
-  const card=document.getElementById('writingPlanCard');
-  if(!card) return;
-  if(plan) _writingPlan=plan;
-  const day=typeof asOf==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(asOf)?asOf:planToday();
-  const phases=plan.phases;
-  let doneAll=0,totalAll=0;
-  phases.forEach(p=>{
-    const items=Array.isArray(p&&p.items)?p.items:[];
-    totalAll+=items.length;
-    doneAll+=items.filter(it=>it&&it.done).length;
-  });
-  const pct=totalAll?Math.round(doneAll/totalAll*100):0;
-  const title=typeof plan.title==='string'&&plan.title.trim()?plan.title.trim():'写作计划';
-  const updated=typeof plan.updated==='string'?plan.updated.trim():'';
-  const notion=typeof plan.notion==='string'&&/^https?:\/\//i.test(plan.notion.trim())?plan.notion.trim():'';
-  card.hidden=false;
-  card.innerHTML=`
-    <div class="wp-head">
-      <div class="wp-head-main">
-        <div class="wp-title-row">
-          <div class="wp-title">${esc(title)}</div>
-          <span class="wp-badge">可勾选</span>
-        </div>
-        <div class="wp-meta">
-          ${updated?`<span class="wp-updated">更新于 ${esc(updated)}</span>`:''}
-          ${updated&&notion?'<span>·</span>':''}
-          ${notion?`<a class="wp-link" href="${escAttr(notion)}" target="_blank" rel="noopener noreferrer">在 Notion 打开</a>`:''}
-        </div>
-      </div>
-      <div class="wp-count">${doneAll}/${totalAll}</div>
-    </div>
-    <div class="wp-track" aria-hidden="true"><div class="wp-fill" style="width:${pct}%"></div></div>
-    <div class="wp-sync">
-      <button type="button" class="wp-token" id="wpTokenBtn">令牌设置</button>
-      <span>勾选会写入 GitHub，页面马上更新。GitHub Pages 可能要 1–2 分钟才和仓库一致。</span>
-      <span id="writingPlanStatus" class="wp-status${_writingPlanStatusError?' is-error':''}">${esc(_writingPlanStatus)}</span>
-    </div>
-    <div class="wp-phases"></div>`;
-  const tokenBtn=card.querySelector('#wpTokenBtn');
-  if(tokenBtn) tokenBtn.addEventListener('click', openWritingPlanTokenSettings);
-  const built=buildWritingPlanDaily(plan, day);
-  const shift=built?built.shift:0;
-  if(built) card.insertBefore(built.block, card.firstChild);
-  const wrap=card.querySelector('.wp-phases');
-  if(!phases.length){
-    wrap.innerHTML='<div class="wp-missing">还没有阶段</div>';
-    return;
-  }
-  phases.forEach((p,pi)=>{
-    const items=Array.isArray(p&&p.items)?p.items:[];
-    const done=items.filter(it=>it&&it.done).length;
-    const phasePct=items.length?Math.round(done/items.length*100):0;
-    const name=p&&typeof p.name==='string'?p.name:'';
-    let span=p&&typeof p.window==='string'?p.window:'';
-    if(shift>0&&pi>0&&span) span+='（顺延 '+shift+' 天）';
-    const sec=document.createElement('section');
-    sec.className='wp-phase';
-    sec.innerHTML=`
-      <div class="wp-phase-head">
-        <div class="wp-phase-main">
-          <div class="wp-phase-name">${esc(name)}</div>
-          ${span?`<div class="wp-phase-window">${esc(span)}</div>`:''}
-        </div>
-        <div class="wp-phase-count">${done}/${items.length}</div>
-      </div>
-      <div class="wp-track wp-track-sm" aria-hidden="true"><div class="wp-fill" style="width:${phasePct}%"></div></div>
-      <ul class="wp-items"></ul>`;
-    const ul=sec.querySelector('.wp-items');
-    items.forEach((it,ii)=>{
-      const text=it&&typeof it.text==='string'?it.text:'';
-      appendPlanTask(ul, {text, done:!!(it&&it.done)}, {
-        target:{type:'phase', phaseIndex:pi, itemIndex:ii, text}
-      });
-    });
-    wrap.appendChild(sec);
-  });
-}
-
 load();
-loadWritingPlan();
 </script>
 </body>
 </html>
